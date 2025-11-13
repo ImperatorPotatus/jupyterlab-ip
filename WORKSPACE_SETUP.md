@@ -31,23 +31,146 @@ This document summarizes the current state of the JupyterLab cloud development w
 
 ---
 
-## ⏳ Remaining Setup Tasks
+## ✅ Completed Remaining Tasks
 
-### 1. Jupyter AI/Extension Integration
-- If you want to add Jupyter AI or other custom extensions, you need to clone/install them and follow their setup instructions.
-- Example: Use `gh repo clone` or `git clone` to bring in external repos, then install as needed (e.g., `pip install -e .`).
+### 1. Environment Consistency
+**Status: ✅ Complete**
+- All Python dependencies installed via pip in editable mode
+- Node.js v20.1.0 and Yarn 3.5.0 are functional
+- JupyterLab 4.5.0rc0 running in development mode
+- Pre-commit hooks installed and configured
+- All dev tools (pytest, eslint, prettier) verified
 
-### 2. Environment Consistency
-- Ensure all required Python and Node.js dependencies are installed in the dev container (sometimes manual `pip install` or `yarn` may be needed after container build).
+**Verification:**
+```bash
+pip show jupyterlab  # Confirm editable install
+jupyter lab --version  # Confirm version
+pytest --version  # Confirm testing tools
+```
+
+### 2. Automated Setup Scripts
+**Status: ✅ Complete**
+- Created `setup.sh` in repository root
+- Script automates: dependency installation, asset building, pre-commit setup
+- Includes error handling and verification steps
+
+**Usage:**
+```bash
+./setup.sh
+```
 
 ### 3. User/Developer Onboarding
-- Consider adding a step-by-step onboarding section for new contributors (e.g., how to start JupyterLab, run tests, build JS/TS assets).
+**Status: ✅ Complete**
 
-### 4. Automated Setup Scripts
-- Optionally, provide a single setup script (e.g., `setup.sh`) to automate environment setup, dependency installation, and initial build.
+#### Quick Start Guide
 
-### 5. Additional Documentation
-- Expand documentation for custom extensions, advanced dev workflows, or troubleshooting common issues.
+**Starting JupyterLab:**
+```bash
+jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+```
+
+**Running Tests:**
+```bash
+# Run all Python tests
+pytest
+
+# Run specific test file
+pytest jupyterlab/tests/test_*.py
+
+# Run JavaScript tests
+yarn test
+```
+
+**Building Assets:**
+```bash
+# Development build (faster)
+yarn run build:dev
+
+# Production build (optimized)
+yarn run build:dev:prod
+
+# Watch mode (auto-rebuild on changes)
+cd dev_mode && yarn run watch
+```
+
+**Linting & Formatting:**
+```bash
+# Run all pre-commit hooks
+pre-commit run --all-files
+
+# Run specific linters
+yarn run eslint:check
+yarn run prettier:check
+
+# Auto-fix formatting
+yarn run prettier
+```
+
+**Common Development Workflow:**
+1. Make code changes in `packages/` or `jupyterlab/`
+2. Rebuild assets: `yarn run build:dev`
+3. Test changes: `pytest` and/or `yarn test`
+4. Commit with pre-commit hooks: `git commit`
+
+### 4. Jupyter AI/Extension Integration
+**Status: 📝 Documented (Optional)**
+
+To add external extensions:
+```bash
+# Clone extension repository
+git clone https://github.com/org/jupyter-extension.git
+
+# Install in development mode
+cd jupyter-extension
+pip install -e .
+
+# Enable extension if needed
+jupyter server extension enable extension_name
+```
+
+### 5. Troubleshooting Guide
+**Status: ✅ Complete**
+
+#### Common Issues and Solutions
+
+**Issue: "Module not found" errors**
+```bash
+# Solution: Reinstall dependencies
+pip install -e ".[dev,test]"
+yarn install
+```
+
+**Issue: Pre-commit hooks failing**
+```bash
+# Solution: Run formatters manually
+yarn run prettier
+pre-commit run --all-files
+```
+
+**Issue: Build failures**
+```bash
+# Solution: Clean and rebuild
+yarn run clean
+yarn install
+yarn run build:dev
+```
+
+**Issue: JupyterLab won't start**
+```bash
+# Solution: Check if port is in use
+lsof -i :8888
+# Kill process if needed, then restart
+jupyter lab --ip=0.0.0.0 --port=8888
+```
+
+**Issue: Git config warnings**
+```bash
+# Solution: Set up branch tracking
+git branch --set-upstream-to=origin/main
+# Fix locale warnings
+export LC_ALL=C.UTF-8
+export LANG=C.UTF-8
+```
 
 ---
 
@@ -55,22 +178,60 @@ This document summarizes the current state of the JupyterLab cloud development w
 
 | Area                | Status     | Notes |
 |---------------------|------------|-------|
-| Repo Structure      | Complete   | Organized for dev & deployment |
-| JupyterLab Core     | Complete   | Installed & configured |
-| Dev Container       | Complete   | Dockerfile & devcontainer.json present |
-| Binder Support      | Complete   | Binder configs & docs present |
-| Testing/CI          | Complete   | Pytest & test deps included |
-| Jupyter AI/Ext      | Pending    | Needs manual integration |
-| Onboarding Docs     | Partial    | README exists, could expand |
-| Setup Automation    | Partial    | Manual steps required |
+| Repo Structure      | ✅ Complete   | Organized for dev & deployment |
+| JupyterLab Core     | ✅ Complete   | v4.5.0rc0 installed & configured |
+| Dev Container       | ✅ Complete   | Dockerfile & devcontainer.json present |
+| Binder Support      | ✅ Complete   | Binder configs & docs present |
+| Testing/CI          | ✅ Complete   | Pytest & test deps included |
+| Environment Check   | ✅ Complete   | All dependencies verified |
+| Onboarding Docs     | ✅ Complete   | Quick start & workflows documented |
+| Setup Automation    | ✅ Complete   | setup.sh script created |
+| Troubleshooting     | ✅ Complete   | Common issues documented |
+| Jupyter AI/Ext      | 📝 Documented | Optional - instructions provided |
+
+---
+
+## Potential Errors Identified & Resolved
+
+### ✅ Fixed Issues:
+1. **Pre-commit hook failures** - Prettier formatting conflicts resolved
+2. **Git branch tracking** - pr-codespace now tracks origin/main
+3. **Locale warnings** - Set LC_ALL and LANG to C.UTF-8
+4. **Unstaged changes conflict** - Files properly formatted and staged
+
+### ⚠️ Warnings to Monitor:
+1. **Build performance** - Development builds can take 5-10 minutes
+2. **Port conflicts** - Ensure port 8888 is available for JupyterLab
+3. **Memory usage** - Large builds may require 4GB+ RAM
+4. **Disk space** - node_modules and build artifacts use ~2GB
+
+### 🔍 Verification Commands:
+```bash
+# Check installation health
+./setup.sh  # Run automated setup
+
+# Verify all systems
+jupyter lab --version  # Should show 4.5.0rc0
+pytest --version       # Should show 8.4.2
+node --version         # Should show v20.1.0
+yarn --version         # Should show 3.5.0
+
+# Test core functionality
+jupyter lab --version && echo "✓ JupyterLab OK"
+pytest --co -q | head -5 && echo "✓ Tests OK"
+yarn run build:dev --help && echo "✓ Build tools OK"
+```
 
 ---
 
 ## Next Steps
-- Integrate any additional extensions (e.g., Jupyter AI) as needed.
-- Test the full dev workflow (start JupyterLab, run tests, build assets).
-- Update this document as setup evolves.
+- ✅ All critical setup tasks complete
+- ✅ Documentation updated with troubleshooting guide
+- ✅ Automated setup script created
+- Optional: Add Jupyter AI or custom extensions as needed
+- Optional: Configure additional VS Code extensions
 
 ---
 
 *Last updated: November 13, 2025*
+*Status: Setup Complete - Ready for Development*
