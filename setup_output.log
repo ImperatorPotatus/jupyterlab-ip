@@ -1,0 +1,417 @@
+🚀 Starting JupyterLab Development Environment Setup...
+
+[DEBUG 20:23:28] Checking for required files (package.json, pyproject.toml)...
+[DEBUG 20:23:28] ✓ Required files found
+[DEBUG 20:23:28] Current directory: /workspaces/jupyterlab-ip
+[DEBUG 20:23:28] Python version: Python 3.14.0
+[DEBUG 20:23:28] Node version: v20.1.0
+[DEBUG 20:23:29] Yarn version: 3.5.0
+📦 Step 1/5: Installing Python dependencies...
+[DEBUG 20:23:29] Running: pip install -e .[dev,test,docs]
+[DEBUG 20:23:34] Python dependencies installed in 5 seconds
+📦 Step 2/5: Installing Node.js dependencies...
+[DEBUG 20:23:34] Running: yarn install
+[DEBUG 20:23:34] Checking if node_modules exists: yes
+➤ YN0000: ┌ Project validation
+➤ YN0057: │ @jupyterlab/application-top: Resolutions field will be ignored
+➤ YN0057: │ @jupyterlab/example-federated-core: Resolutions field will be ignored
+➤ YN0000: └ Completed
+➤ YN0000: ┌ Resolution step
+➤ YN0002: │ @jupyterlab/cell-toolbar-extension@workspace:packages/cell-toolbar-extension doesn't provide react (p9b3fb), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/completer@workspace:packages/completer doesn't provide react (pb6629), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/console-extension@workspace:packages/console-extension doesn't provide react (p43f42), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/csvviewer-extension@workspace:packages/csvviewer-extension doesn't provide react (pc0654), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/debugger-extension@workspace:packages/debugger-extension doesn't provide react (p03594), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/documentsearch-extension@workspace:packages/documentsearch-extension doesn't provide react (p625eb), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/extensionmanager-extension@workspace:packages/extensionmanager-extension doesn't provide react (pf4c35), requested by @jupyterlab/settingregistry
+➤ YN0060: │ @jupyterlab/extensionmanager@workspace:packages/extensionmanager provides react (pc6bfe) with version 18.2.0, which doesn't satisfy what react-paginate requests
+➤ YN0002: │ @jupyterlab/filebrowser-extension@workspace:packages/filebrowser-extension doesn't provide react (p297ab), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/fileeditor-extension@workspace:packages/fileeditor-extension doesn't provide react (p034cc), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/galata-extension@workspace:galata/extension doesn't provide react (p94674), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/galata@workspace:galata doesn't provide react (pf71ca), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/htmlviewer-extension@workspace:packages/htmlviewer-extension doesn't provide react (p251e4), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/mainmenu-extension@workspace:packages/mainmenu-extension doesn't provide react (pe6ae9), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/markdownviewer-extension@workspace:packages/markdownviewer-extension doesn't provide react (p3482b), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/metadataform-extension@workspace:packages/metadataform-extension doesn't provide react (p7f08d), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/metadataform@workspace:packages/metadataform doesn't provide @rjsf/utils (p26354), requested by @rjsf/core
+➤ YN0002: │ @jupyterlab/metadataform@workspace:packages/metadataform doesn't provide @rjsf/utils (p4b312), requested by @rjsf/validator-ajv8
+➤ YN0002: │ @jupyterlab/metapackage@workspace:packages/metapackage doesn't provide react (pc1a66), requested by @jupyterlab/settingregistry
+➤ YN0060: │ @jupyterlab/repo-top@workspace:. provides stylelint (pb09b9) with version 15.10.1, which doesn't satisfy what stylelint-config-prettier requests
+➤ YN0002: │ @jupyterlab/repo-top@workspace:. doesn't provide typescript (pa56a5), requested by typedoc
+➤ YN0002: │ @jupyterlab/services@workspace:packages/services doesn't provide react (p3d5c2), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/statusbar-extension@workspace:packages/statusbar-extension doesn't provide react (pba42f), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/terminal-extension@workspace:packages/terminal-extension doesn't provide @xterm/xterm (p4df8e), requested by @xterm/addon-search
+➤ YN0002: │ @jupyterlab/terminal-extension@workspace:packages/terminal-extension doesn't provide react (p7805a), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/toc-extension@workspace:packages/toc-extension doesn't provide react (p336fb), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @jupyterlab/translation-extension@workspace:packages/translation-extension doesn't provide react (p854cf), requested by @jupyterlab/settingregistry
+➤ YN0002: │ @nrwl/devkit@npm:16.5.2 doesn't provide nx (p83c1a), requested by @nx/devkit
+➤ YN0000: │ Some peer dependencies are incorrectly met; run yarn explain peer-requirements <hash> for details, where <hash> is the six-letter p-prefixed code
+➤ YN0000: └ Completed in 0s 837ms
+➤ YN0000: ┌ Fetch step
+➤ YN0000: └ Completed in 18s 132ms
+➤ YN0000: ┌ Link step
+➤ YN0000: └ Completed in 1s 342ms
+➤ YN0000: Done with warnings in 20s 750ms
+[DEBUG 20:23:56] Node.js dependencies installed in 22 seconds
+[DEBUG 20:23:57] node_modules size: 914M	node_modules
+🔨 Step 3/5: Building JavaScript/TypeScript assets...
+[DEBUG 20:23:57] Running: yarn run build:dev
+[DEBUG 20:23:58] Available disk space: 25G
+
+> @jupyterlab/repo-top@0.0.1 integrity
+> node scripts/ensure-buildutils.js && node buildutils/lib/ensure-repo.js
+
+Repo integrity verified!
+
+> @jupyterlab/repo-top@0.0.1 prebuild:all
+> npm run build:utils && npm run build:builder
+
+
+> @jupyterlab/repo-top@0.0.1 build:utils
+> cd buildutils && npm run build
+
+
+> @jupyterlab/buildutils@4.5.0-rc.0 build
+> tsc && cd template && npm run build
+
+
+> @jupyterlab/template@4.5.0-rc.0 build
+> tsc -b
+
+
+> @jupyterlab/repo-top@0.0.1 build:builder
+> cd builder && npm run build
+
+
+> @jupyterlab/builder@4.5.0-rc.0 build
+> tsc
+
+
+> @jupyterlab/repo-top@0.0.1 build:all
+> lerna run build:all
+
+lerna notice cli v7.1.4
+lerna info versioning independent
+
+ >  Lerna (powered by Nx)   Running target build:all for 5 projects:
+
+    - @jupyterlab/lsp-extension
+    - @jupyterlab/metapackage
+    - @jupyterlab/nbconvert-css
+    - @jupyterlab/services
+    - @jupyterlab/testing
+
+
+
+> @jupyterlab/testing:"build:all"
+
+
+> @jupyterlab/testing@4.5.0-rc.0 build
+> tsc -b
+
+
+> @jupyterlab/services:"build:all"
+
+
+> @jupyterlab/services@7.5.0-rc.0 build
+> tsc -b
+
+asset [1m[32m./dist/index.js[39m[22m 159 KiB [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: main) 1 related asset
+runtime modules 1.13 KiB 5 modules
+modules by path [1m./lib/[39m[22m 298 KiB 46 modules
+modules by path [1m../[39m[22m 262 KiB
+  modules by path [1m../../node_modules/[39m[22m 204 KiB 11 modules
+  modules by path [1m../coreutils/lib/*.js[39m[22m 35.9 KiB
+    [1m../coreutils/lib/index.js[39m[22m 1.37 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 10 modules
+  modules by path [1m../statedb/lib/*.js[39m[22m 21.8 KiB
+    [1m../statedb/lib/index.js[39m[22m 1.31 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 5 modules
+webpack 5.94.0 compiled [1m[32msuccessfully[39m[22m in 4465 ms
+
+> @jupyterlab/lsp-extension:"build:all"
+
+
+> @jupyterlab/lsp-extension@4.5.0-rc.0 build
+> tsc -b
+
+
+> @jupyterlab/nbconvert-css:"build:all"
+
+
+> @jupyterlab/nbconvert-css@4.5.0-rc.0 build
+> webpack --mode=production
+
+asset [1m[33mindex.css[39m[22m [1m[33m249 KiB[39m[22m [1m[33m[compared for emit][39m[22m [1m[33m[big][39m[22m (name: main)
+asset [1m[32mindex.js[39m[22m 0 bytes [1m[33m[compared for emit][39m[22m [1m[32m[minimized][39m[22m (name: main)
+Entrypoint [1mmain[39m[22m [1m[33m[big][39m[22m 249 KiB = [1m[32mindex.css[39m[22m 249 KiB [1m[32mindex.js[39m[22m 0 bytes
+orphan modules 335 KiB (javascript) 14.7 KiB (runtime) [1m[33m[orphan][39m[22m 288 modules
+cacheable modules 249 KiB (css/mini-extract) 10.1 KiB (javascript)
+  modules by path [1m../ui-components/style/[39m[22m 127 KiB 19 modules
+  modules by path [1m../../node_modules/@lumino/[39m[22m 12.5 KiB 12 modules
+  modules by path [1m../apputils/style/[39m[22m 22.7 KiB 8 modules
+  modules by path [1m../cells/style/[39m[22m 13.1 KiB
+    css ../../node_modules/css-loader/dist/cjs.js![1m../cells/style/collapser.css[39m[22m 1.01 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 5 modules
+  modules by path [1m../notebook/style/[39m[22m 19 KiB
+    css ../../node_modules/css-loader/dist/cjs.js![1m../notebook/style/toolbar.css[39m[22m 1010 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    + 4 modules
+  modules by path [1m../codeeditor/style/[39m[22m 2.95 KiB
+    css ../../node_modules/css-loader/dist/cjs.js![1m../codeeditor/style/linecol.css[39m[22m 1.7 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    css ../../node_modules/css-loader/dist/cjs.js![1m../codeeditor/style/base.css[39m[22m 1.25 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  + 10 modules
+
+[1m[33mWARNING[39m[22m in [1masset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets:
+  index.css (249 KiB)[39m[22m
+
+[1m[33mWARNING[39m[22m in [1mentrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.
+Entrypoints:
+  main (249 KiB)
+      index.css
+      index.js
+[39m[22m
+
+[1m[33mWARNING[39m[22m in [1mwebpack performance recommendations:
+You can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.
+For more info visit https://webpack.js.org/guides/code-splitting/[39m[22m
+
+webpack 5.94.0 compiled with [1m[33m3 warnings[39m[22m in 1342 ms
+   
+> @jupyterlab/metapackage:"build:all"
+
+
+> @jupyterlab/metapackage@4.5.0-rc.0 build
+> tsc -b
+
+
+ 
+
+ >  Lerna (powered by Nx)   Successfully ran target build:all for 5 projects
+
+
+
+> @jupyterlab/repo-top@0.0.1 postbuild:all
+> npm run build:testutils && npm run build:galata
+
+
+> @jupyterlab/repo-top@0.0.1 build:testutils
+> cd testutils && npm run build
+
+
+> @jupyterlab/testutils@4.5.0-rc.0 build
+> tsc -b
+
+
+> @jupyterlab/repo-top@0.0.1 build:galata
+> cd galata && npm run build
+
+
+> @jupyterlab/galata@5.5.0-rc.0 build
+> npm run build:extension && npm run build:galata
+
+
+> @jupyterlab/galata@5.5.0-rc.0 build:extension
+> cd extension && npm run build && cd ..
+
+
+> @jupyterlab/galata-extension@5.5.0-rc.0 build
+> npm run build:lib && npm run build:labextension
+
+
+> @jupyterlab/galata-extension@5.5.0-rc.0 build:lib
+> tsc
+
+
+> @jupyterlab/galata-extension@5.5.0-rc.0 build:labextension
+> node ../../node_modules/@jupyterlab/builder/lib/build-labextension.js --core-path ../../dev_mode --development .
+
+
+Compilation starting…
+
+
+Compilation finished
+
+asset remoteEntry.77e48b88b90fb15ebd83.js 26.5 KiB [emitted] [immutable] (name: @jupyterlab/galata-extension) 1 related asset
+asset lib_extension_index_js.59743b9da90d1b8bb0d5.js 24.2 KiB [emitted] [immutable] 1 related asset
+runtime modules 17.6 KiB 12 modules
+built modules 20.6 KiB (javascript) 168 bytes (consume-shared) 42 bytes (share-init) [built]
+  javascript modules 20.6 KiB
+    container entry 42 bytes [built] [code generated]
+    ../lib/extension/index.js 720 bytes [built] [code generated]
+    ../lib/extension/global.js 19.4 KiB [built] [code generated]
+    ../lib/extension/tokens.js 468 bytes [built] [code generated]
+  consume-shared-module modules 168 bytes
+    consume shared module (default) @jupyterlab/apputils@^4.6.0-rc.0 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @lumino/algorithm@^2.0.0 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @lumino/signaling@^2.0.0 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @lumino/coreutils@^2.0.0 (singleton) 42 bytes [built] [code generated]
+  provide shared module (default) @jupyterlab/galata-extension@5.5.0-rc.0 = ../lib...(truncated) 42 bytes [built] [code generated]
+webpack 5.94.0 compiled successfully in 985 ms
+
+> @jupyterlab/galata@5.5.0-rc.0 build:galata
+> tsc -b
+
+
+> @jupyterlab/application-top@4.5.0-rc.0 build
+> npm run clean && webpack
+
+
+> @jupyterlab/application-top@4.5.0-rc.0 clean
+> rimraf build
+
+(node:32759) [DEP_WEBPACK_MODULE_ISSUER] DeprecationWarning: Module.issuer: Use new ModuleGraph API
+(Use `node --trace-deprecation ...` to show where the warning was created)
+assets by path *.js 80.8 MiB
+  assets by chunk 55.9 MiB (id hint: vendors)
+    asset vendors-node_modules_mermaid-js_layout-elk_dist_chunks_mermaid-layout-elk_core_render-2SQLY5QG_mjs.2871a7a450bf38ea973c.js 4.24 MiB [emitted] [immutable] (id hint: vendors)
+    asset vendors-node_modules_cytoscape_dist_cytoscape_esm_mjs.6cfead25c27e205fd6e0.js 2.66 MiB [emitted] [immutable] (id hint: vendors)
+    asset vendors-node_modules_mermaid-js_parser_dist_mermaid-parser_core_mjs.c27ddbf9c309d209c2e0.js 2.66 MiB [emitted] [immutable] (id hint: vendors)
+    asset vendors-node_modules_vega-lite_build_src_index_js.7bd0ac8613b2fc63edbb.js 2.63 MiB [emitted] [immutable] (id hint: vendors)
+    + 127 assets
+  + 227 assets
+assets by chunk 3.11 MiB (auxiliary id hint: vendors)
+  assets by path *.woff 524 KiB 25 assets
+  assets by path *.svg 1.73 MiB 3 assets
+  assets by path *.eot 363 KiB 3 assets
+  assets by path *.ttf 362 KiB 3 assets
+  assets by path *.woff2 164 KiB 3 assets
+asset index.html 1.98 KiB [emitted]
+orphan modules 846 KiB [orphan] 717 modules
+runtime modules 332 KiB 16 modules
+javascript modules 26 MiB
+  modules by path ../node_modules/ 20.6 MiB 3082 modules
+  modules by path ../packages/ 5.38 MiB 810 modules
+  modules by path ./ 32.9 KiB 5 modules
+  + 5 modules
+asset modules 134 KiB (javascript) 3.11 MiB (asset) 289 modules
+provide-module modules 5.95 KiB 145 modules
+consume-shared-module modules 5.95 KiB 145 modules
+json modules 18.1 KiB
+  modules by path ../node_modules/ajv/dist/ 3.07 KiB 2 modules
+  + 3 modules
+
+WARNING in color
+  Multiple versions of color found:
+    3.2.1 /workspaces/jupyterlab-ip/~/react-base16-styling/~/color
+    5.0.0 /workspaces/jupyterlab-ip/~/color
+
+WARNING in color-convert
+  Multiple versions of color-convert found:
+    1.9.3 /workspaces/jupyterlab-ip/~/color-convert from /workspaces/jupyterlab-ip/~/react-base16-styling/~/color/index.js
+    3.1.0 /workspaces/jupyterlab-ip/~/color/~/color-convert from /workspaces/jupyterlab-ip/~/color/index.js
+
+WARNING in color-name
+  Multiple versions of color-name found:
+    1.1.3 /workspaces/jupyterlab-ip/~/color-convert/~/color-name from /workspaces/jupyterlab-ip/~/color-convert/conversions.js
+    1.1.4 /workspaces/jupyterlab-ip/~/color-name from /workspaces/jupyterlab-ip/~/color-string/index.js
+    2.0.0 /workspaces/jupyterlab-ip/~/color/~/color-name from /workspaces/jupyterlab-ip/~/color/~/color-string/index.js
+
+WARNING in color-string
+  Multiple versions of color-string found:
+    1.9.1 /workspaces/jupyterlab-ip/~/color-string from /workspaces/jupyterlab-ip/~/react-base16-styling/~/color/index.js
+    2.0.1 /workspaces/jupyterlab-ip/~/color/~/color-string from /workspaces/jupyterlab-ip/~/color/index.js
+
+WARNING in cose-base
+  Multiple versions of cose-base found:
+    1.0.3 /workspaces/jupyterlab-ip/~/cose-base from /workspaces/jupyterlab-ip/~/cytoscape-cose-bilkent/cytoscape-cose-bilkent.js
+    2.2.0 /workspaces/jupyterlab-ip/~/cytoscape-fcose/~/cose-base from /workspaces/jupyterlab-ip/~/cytoscape-fcose/cytoscape-fcose.js
+
+WARNING in d3-array
+  Multiple versions of d3-array found:
+    2.12.1 /workspaces/jupyterlab-ip/~/d3-sankey/~/d3-array from /workspaces/jupyterlab-ip/~/d3-sankey/src/sankey.js
+    3.2.4 /workspaces/jupyterlab-ip/~/d3-array from /workspaces/jupyterlab-ip/~/d3/src/index.js
+
+WARNING in d3-path
+  Multiple versions of d3-path found:
+    1.0.9 /workspaces/jupyterlab-ip/~/d3-sankey/~/d3-path from /workspaces/jupyterlab-ip/~/d3-sankey/~/d3-shape/src/arc.js
+    3.1.0 /workspaces/jupyterlab-ip/~/d3-path from /workspaces/jupyterlab-ip/~/d3/src/index.js
+
+WARNING in d3-shape
+  Multiple versions of d3-shape found:
+    1.3.7 /workspaces/jupyterlab-ip/~/d3-sankey/~/d3-shape from /workspaces/jupyterlab-ip/~/d3-sankey/src/sankeyLinkHorizontal.js
+    3.2.0 /workspaces/jupyterlab-ip/~/d3-shape from /workspaces/jupyterlab-ip/~/d3/src/index.js
+
+WARNING in layout-base
+  Multiple versions of layout-base found:
+    1.0.2 /workspaces/jupyterlab-ip/~/layout-base from /workspaces/jupyterlab-ip/~/cose-base/cose-base.js
+    2.0.1 /workspaces/jupyterlab-ip/~/cytoscape-fcose/~/layout-base from /workspaces/jupyterlab-ip/~/cytoscape-fcose/~/cose-base/cose-base.js
+
+WARNING in tslib
+  Multiple versions of tslib found:
+    1.14.1 /workspaces/jupyterlab-ip/~/@microsoft/fast-foundation/~/tslib from /workspaces/jupyterlab-ip/~/@microsoft/fast-foundation/dist/esm/design-token/design-token.js
+    2.6.0 /workspaces/jupyterlab-ip/~/tslib from /workspaces/jupyterlab-ip/~/@jupyter/web-components/dist/esm/avatar/index.js
+
+WARNING in vega-expression
+  Multiple versions of vega-expression found:
+    5.0.1 /workspaces/jupyterlab-ip/~/vega-lite/~/vega-expression from /workspaces/jupyterlab-ip/~/vega-lite/build/src/compile/data/expressions.js
+    5.2.0 /workspaces/jupyterlab-ip/~/vega-expression from /workspaces/jupyterlab-ip/~/vega/build/vega.module.js
+
+WARNING in vscode-jsonrpc
+  Multiple versions of vscode-jsonrpc found:
+    6.0.0 /workspaces/jupyterlab-ip/~/vscode-jsonrpc from /workspaces/jupyterlab-ip/~/langium/lib/utils/event.js
+    8.2.0 /workspaces/jupyterlab-ip/~/vscode-ws-jsonrpc/~/vscode-jsonrpc from /workspaces/jupyterlab-ip/~/vscode-ws-jsonrpc/lib/index.js
+
+Check how you can resolve duplicate packages: 
+https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin#resolving-duplicate-packages-in-your-bundle
+
+webpack 5.94.0 compiled with 12 warnings in 29060 ms
+
+asset index.css 19.1 KiB [compared for emit] (name: index)
+asset index.js 0 bytes [compared for emit] [minimized] (name: index)
+Entrypoint index 19.1 KiB = index.css 19.1 KiB index.js 0 bytes
+orphan modules 22.9 KiB (javascript) 937 bytes (runtime) [orphan] 8 modules
+cacheable modules 50 bytes (javascript) 19.1 KiB (css/mini-extract)
+  ../packages/theme-dark-extension/style/theme.css 50 bytes [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-dark-extension/style/variables.css 18.3 KiB [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-dark-extension/style/theme.css 769 bytes [built] [code generated]
+webpack 5.94.0 compiled successfully in 2410 ms
+
+asset index.css 18.1 KiB [compared for emit] (name: index)
+asset index.js 0 bytes [compared for emit] [minimized] (name: index)
+Entrypoint index 18.1 KiB = index.css 18.1 KiB index.js 0 bytes
+orphan modules 22 KiB (javascript) 937 bytes (runtime) [orphan] 8 modules
+cacheable modules 50 bytes (javascript) 18.1 KiB (css/mini-extract)
+  ../packages/theme-dark-high-contrast-extension/style/theme.css 50 bytes [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-dark-high-contrast-extension/style/variables.css 17.4 KiB [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-dark-high-contrast-extension/style/theme.css 769 bytes [built] [code generated]
+webpack 5.94.0 compiled successfully in 2412 ms
+
+asset index.css 17.7 KiB [compared for emit] (name: index)
+asset index.js 0 bytes [compared for emit] [minimized] (name: index)
+Entrypoint index 17.7 KiB = index.css 17.7 KiB index.js 0 bytes
+orphan modules 21.5 KiB (javascript) 937 bytes (runtime) [orphan] 8 modules
+cacheable modules 50 bytes (javascript) 17.7 KiB (css/mini-extract)
+  ../packages/theme-light-extension/style/theme.css 50 bytes [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-light-extension/style/variables.css 17.1 KiB [built] [code generated]
+  css ../node_modules/css-loader/dist/cjs.js!../packages/theme-light-extension/style/theme.css 572 bytes [built] [code generated]
+webpack 5.94.0 compiled successfully in 2408 ms
+[DEBUG 20:25:52] Build completed in 114 seconds
+🪝 Step 4/5: Setting up pre-commit hooks...
+[DEBUG 20:25:52] Running: pre-commit install
+Running in migration mode with existing hooks at .git/hooks/pre-commit.legacy
+Use -f to use only pre-commit.
+pre-commit installed at .git/hooks/pre-commit
+[DEBUG 20:25:52] Checking .git/hooks/pre-commit: exists
+✅ Step 5/5: Verifying installation...
+[DEBUG 20:25:52] Starting verification checks...
+[DEBUG 20:25:55] JupyterLab version: 4.5.0rc0
+   ✓ JupyterLab is installed (4.5.0rc0)
+[DEBUG 20:25:59] Pytest version: pytest 8.4.2
+   ✓ Pytest is available (pytest 8.4.2)
+[DEBUG 20:25:59] Node.js version: v20.1.0
+   ✓ Node.js is available (v20.1.0)
+[DEBUG 20:26:00] Yarn version: 3.5.0
+   ✓ Yarn is available (3.5.0)
+[DEBUG 20:26:00] Checking JupyterLab installation mode...
+[DEBUG 20:26:00]   Location: /opt/conda/lib/python3.14/site-packages
+[DEBUG 20:26:00]   Editable project location: /workspaces/jupyterlab-ip
+
+✨ Setup complete! You can now:
+   • Start JupyterLab: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+   • Run tests: pytest
+   • Build assets: yarn run build:dev
+   • Run linters: pre-commit run --all-files
+
+[DEBUG 20:26:00] Setup script finished successfully
